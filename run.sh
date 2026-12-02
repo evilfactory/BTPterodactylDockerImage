@@ -14,10 +14,10 @@ fi
 
 if [[ "$ADD_PACKAGES" == 1 ]]
 then 
-    ./SteamWorkshopDownloader.linux-x64 btsetconfigplayer --modfolder LocalMods --configplayerfile config_player.xml
+    ./SteamWorkshopDownloader.linux-x64 btsetconfigplayer --modfolder LocalMods --configplayerfile config_player.xml --dlcfolder DLC
 fi 
 
 if [[ ! -z "$COLLECTION" ]] && [[ "$ADD_PACKAGES_COLLECTION" == 1 ]]
 then 
-    ./SteamWorkshopDownloader.linux-x64 btsetconfigfromcollection --collection $COLLECTION --configplayerfile config_player.xml
+    ./SteamWorkshopDownloader.linux-x64 btsetconfigfromcollection --collection $COLLECTION --configplayerfile config_player.xml --dlcfolder DLC
 fi 
